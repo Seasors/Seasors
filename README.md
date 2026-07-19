@@ -4,7 +4,7 @@
 
 I build resilient multi-cloud environments, engineer zero-downtime deployment pipelines, and enforce infrastructure-as-code principles. Whether it is managing Kubernetes clusters, writing Terraform modules, or owning escalated P1 incidents, my goal is always the same: keep production up, make deployments faster, and reduce manual operations.
 
-🚀 **[Explore My Interactive Proof-of-Work Portfolio Here](https://violet-operator-485832.framer.app)**
+🚀 **[Explore My Interactive Proof-of-Work Portfolio Here](https://violet-operator-485832.framer.app/)**
 
 ---
 
